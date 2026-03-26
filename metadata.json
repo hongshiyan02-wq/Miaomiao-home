@@ -1,0 +1,7 @@
+{
+  "name": "喵喵陪伴 (MiaoMiao Companion)",
+  "description": "一个温馨的桌面小猫陪伴助手，提供整点播报、天气提醒和休息建议。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
